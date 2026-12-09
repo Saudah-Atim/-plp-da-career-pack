@@ -6,7 +6,7 @@
 
 **Interviewer:** Self-assessment
 
-**Date:** 10 December 2026
+**Date:** 12 December 2026
 
 I practised answering technical and behavioural interview questions to prepare for Junior Data Analyst opportunities. I focused on explaining concepts clearly and connecting my answers to my Data Analytics training, projects and previous work experience.
 
