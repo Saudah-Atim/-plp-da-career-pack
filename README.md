@@ -67,7 +67,7 @@ I am an aspiring Data Analyst with a background in Quality Assurance. I am inter
 
 - **GitHub Profile:** https://github.com/Saudah-Atim
 - **Pinned Repositories:** Visit my GitHub profile to explore my featured projects.
-- **LinkedIn Capstone Post:** To be added after publication.
+- **LinkedIn Capstone Post:** https://lnkd.in/p/dRsnPZbP
 
 ## Career Goal
 
